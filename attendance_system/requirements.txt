@@ -1,0 +1,8 @@
+pyyaml
+python-dotenv
+bcrypt
+RPLCD
+mfrc522
+RPi.GPIO
+pyfingerprint
+pytest

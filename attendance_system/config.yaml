@@ -1,0 +1,19 @@
+db_path: attendance.db
+logs_dir: logs
+exports_dir: exports
+
+# Default admin settings
+admin_username: admin
+admin_password_hash: ""  # leave empty to be prompted during init_db
+
+# Attendance behavior
+duplicate_window_minutes: 5
+autosave_every_n_records: 5
+autosave_every_n_minutes: 5
+
+# Hardware toggles (set false to use simulation)
+enable_buzzer: true
+enable_led: true
+lcd_enabled: true
+rfid_enabled: true
+fingerprint_enabled: true

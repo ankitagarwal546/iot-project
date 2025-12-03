@@ -1,0 +1,2 @@
+session_id,timestamp_iso,student_id,name,roll_no,branch,course,method
+123e4567-e89b-12d3-a456-426614174000,2025-12-03T09:00:00Z,1,Alice,R001,CSE,DataStructures,RFID+FINGERPRINT
